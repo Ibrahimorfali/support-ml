@@ -1,0 +1,49 @@
+﻿Test;Fråga;Facit;Förslag;Rätt
+Grundtest;Har glömt lösenordet och får inget mejl när jag försöker återställa det.;Konto;Konto;Ja
+Grundtest;Min ansökan har stått som inskickad i en vecka. Hur lång tid tar granskningen?;Ansökan;Ansökan;Ja
+Grundtest;Jag ser att Campus Café ger 25 % men var hittar jag själva koden?;Rabatt;Rabatt;Ja
+Grundtest;Varför står det att mitt studentpass är spärrat?;Studentpass;Studentpass;Ja
+Grundtest;Kan jag byta mejladress i min profil utan att behöva ansöka om nytt kort?;Konto;Konto;Ja
+Grundtest;Gäller rabatten på kursböcker även i nätbutiken?;Rabatt;Rabatt;Ja
+Grundtest;Min ansökan blev godkänd igår men när jag öppnar kortet är det bara en vit ruta.;Studentpass;Studentpass;Ja
+Grundtest;Råkade skriva fel studentnummer i formuläret. Kan jag ändra det efter att jag skickat in?;Ansökan;Ansökan;Ja
+Grundtest;är det här gympriset bara för nya medlemmar eller kan jag som redan tränar där få det också?;Rabatt;Rabatt;Ja
+Grundtest;KAMPUS säger att adressen redan används när jag försöker registrera mig.;Konto;Konto;Ja
+Grundtest;Ni vill att jag kompletterar med hela utbildningens namn, var gör jag det?;Ansökan;Ansökan;Ja
+Grundtest;Måste jag förnya studentpasset inför varje termin?;Studentpass;Studentpass;Ja
+Grundtest;När jag trycker på Skicka ansökan snurrar det bara, har ni fått den?;Ansökan;Ansökan;Ja
+Grundtest;Utgångsdatumet på mitt kort är redan passerat fast jag fortfarande pluggar.;Studentpass;Studentpass;Ja
+Grundtest;blir utloggad så fort jag byter flik i mobilen;Konto;Konto;Ja
+Grundtest;Jag kopierade rabattkoden från erbjudandet men i kassan står det att den är ogiltig.;Rabatt;Rabatt;Ja
+Grundtest;Jag har hittat mobilen igen. Hur får jag bort spärren på mitt pass?;Studentpass;Studentpass;Ja
+Grundtest;Var ser jag varför min ansökan fick avslag?;Ansökan;Ansökan;Ja
+Grundtest;Hur länge till kan man använda erbjudandet på varm dryck?;Rabatt;Rabatt;Ja
+Grundtest;Efter att jag loggat in hamnar jag direkt på inloggningssidan igen. Vad gör jag för fel?;Konto;Konto;Ja
+Grundtest;Mitt studentpass är giltigt men alla rabattkoder har försvunnit från sidan.;Rabatt;Rabatt;Ja
+Grundtest;Jag bytte efternamn i våras och undrar hur jag uppdaterar mina kontouppgifter.;Konto;Konto;Ja
+Grundtest;kortet går ut på fredag, kan jag förlänga det redan nu?;Studentpass;Studentpass;Ja
+Grundtest;Mitt lärosäte finns inte med i listan så jag kommer inte vidare med ansökan.;Ansökan;Ansökan;Ja
+Grundtest;Kan jag ta bort mitt konto när jag slutat studera?;Konto;Konto;Ja
+Grundtest;Någon har kommit åt min telefon, kan ni spärra mitt digitala studentkort direkt?;Studentpass;Studentpass;Ja
+Grundtest;Jag skickade in kompletteringen i måndags. Hur ser jag om någon tittat på den än?;Ansökan;Ansökan;Ja
+Grundtest;Jag valde träning under mina intressen. Hur får jag tillbaka den gamla ordningen på erbjudandena?;Rabatt;Rabatt;Ja
+Grundtest;Står att jag redan har ett pågående ärende när jag försöker ansöka om studentpass. Var hittar jag det?;Ansökan;Ansökan;Ja
+Grundtest;Funkar studentrabatten på caféet ihop med deras stämpelkort?;Rabatt;Rabatt;Ja
+Grundtest;Skapade ett konto nyss men kommer inte in trots att jag skriver rätt lösenord.;Konto;Konto;Ja
+Grundtest;Kan jag visa mitt studentpass på bussen när jag saknar uppkoppling?;Studentpass;Studentpass;Ja
+Svårare frågor;Kommer bara tillbaka till rutan där man fyller i mejl och lösen. Hur tar jag mig in?;Konto;Konto;Ja
+Svårare frågor;Skrev fel efternamn när jag regga mig, var ändrar jag det?;Konto;Konto;Ja
+Svårare frågor;Vill börja använda Kampus men det står att min mejl redan finns. Har aldrig varit inne förut.;Konto;Konto;Ja
+Svårare frågor;Har glömt lösenordet och får inget mejl när jag ber om ett nytt, kan ni hjälpa?;Konto;Konto;Ja
+Svårare frågor;Det har stått väntar sen i måndags. Har nån hunnit kika på mina studieuppgifter?;Ansökan;Ansökan;Ja
+Svårare frågor;Ni ville ha hela namnet på utbildningen. Var fyller jag i det utan att börja om?;Ansökan;Ansökan;Ja
+Svårare frågor;Klicka på skicka igår men fick inget kvitto. Har min ansökn kommit fram?;Ansökan;Ansökan;Ja
+Svårare frågor;Märkte efteråt att jag skrev fel studentnummer. Kan jag rätta det innan ni granskar?;Ansökan;Ansökan;Ja
+Svårare frågor;Fick grönt ljus på ansökan men själva kortet är bara en tom ruta. Vad gör jag?;Studentpass;Ansökan;Nej
+Svårare frågor;Läser en termin till, hur förlänger jag kortet som går ut på fredag?;Studentpass;Studentpass;Ja
+Svårare frågor;Kan logga in som vanligt men det står spärat på passet. Hur får jag igång det igen?;Studentpass;Studentpass;Ja
+Svårare frågor;Behöver visa studentkortet på bussen i morgon. Var ser jag om det gäller då?;Studentpass;Studentpass;Ja
+Svårare frågor;Kortet är aktivt och jag ser 25 % hos fiket men vad ska jag slå in i kassan?;Rabatt;Studentpass;Nej
+Svårare frågor;Kan man få studentpriset på gymmet hela december eller tar kampanjen slut innan dess?;Rabatt;Rabatt;Ja
+Svårare frågor;Får upp ogiltig kod i bokhandelns kassa fast jag precis kopierade den från er.;Rabatt;Rabatt;Ja
+Svårare frågor;Bytte intresse i profilen till träning. Vart tog alla bokreor vägen?;Rabatt;Konto;Nej

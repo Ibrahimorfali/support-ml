@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>KAMPUS · Hjälpcenter</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112f26;--muted:#526a61;--line:#d6e2d9;--green:#0a6843;--mint:#89f4b1;--bg:#f4f8f4;--shadow:0 6px 22px #143f2710;--body:"Segoe UI",Arial,sans-serif}
+html{color-scheme:light}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.49 var(--body);-webkit-font-smoothing:antialiased}
+button,textarea,select{font:inherit;color:inherit}button{background:none;border:none;cursor:pointer;transition:background .15s, color .15s;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600}button:disabled{opacity:.55;cursor:default}
+button:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #347ec8;outline-offset:3px}svg{flex-shrink:0;vertical-align:middle}p,h1,h2,h3{margin:0}p{color:var(--muted)}
+h1,h2,h3{line-height:1.16;font-weight:650;letter-spacing:-.03em}h1{font-size:clamp(34px,4.2vw,52px)}h2{font-size:24px}h3{font-size:19px}
+[hidden]{display:none!important}.frame{width:min(1100px,91vw);margin:auto}header{background:#fff;border-bottom:1px solid var(--line)}
+.row,.nav,.brand,.tabs,.local,.line,.group,.bottom,.minor,.choice,.resultName,footer,.metric{display:flex;align-items:center}
+.nav,.line,.bottom,footer{justify-content:space-between}.nav{min-height:75px;gap:20px}.brand{gap:11px;font-size:21px;font-weight:800;letter-spacing:-.7px}.brand span{font-size:17px;font-weight:550;letter-spacing:-.4px;border-left:1px solid #ccdad1;padding-left:13px;color:#516c60}
+.logo,.circle,.badge{display:inline-grid;place-items:center;flex-shrink:0}.logo{width:37px;height:37px;border-radius:11px;color:#103127;background:var(--mint)}.logo svg{width:23px;height:23px}
+.tabs{gap:26px;align-self:stretch}.tabs button{font-size:15px;color:var(--muted);height:100%;border-bottom:3px solid transparent;padding:4px 2px 0}
+.tabs button[aria-current=page]{color:var(--green);border-color:#168953}.tabs button:hover{color:var(--green)}
+.local{font-size:13px;color:var(--muted);gap:7px}.local svg{width:16px}
+.intro{margin:43px 0 28px}.intro p{font-size:18px;margin-top:12px;max-width:780px}
+.pair{display:grid;grid-template-columns:1.12fr 1fr;gap:21px;align-items:stretch}
+.pane{border-radius:21px;background:white;border:1px solid var(--line);padding:30px 32px;min-width:0;box-shadow:var(--shadow)}
+.editor{display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.minor{font-size:14px;color:var(--muted);gap:7px}.minor svg,.choice svg{width:17px;height:17px}
+.row{gap:10px}.row svg{color:var(--green);width:23px;height:23px}.line{gap:18px}
+textarea{width:100%;resize:vertical;min-height:117px;display:block;font:normal 20px/1.42 var(--body);background:#fafcf9;border:1px solid #b7cfc0;border-radius:13px;padding:15px 17px}
+.mini{font-size:13px;color:var(--muted);margin:7px 1px 0}.mini button{color:var(--green)}
+.group{gap:8px;flex-wrap:wrap;margin-top:10px}.choice,.tertiary{font-size:14px;line-height:1.3;border-radius:9px;padding:9px 12px;color:#275640;border:1px solid var(--line);background:#fff}
+.choice:hover,.tertiary:hover,.choice.chosen{background:#e2f6e8;border-color:#a6d2b3}
+.primary{border-radius:11px;background:var(--green);color:white;min-height:50px;padding:11px 22px;gap:13px;font-size:16px}.primary:hover{background:#064d35}.primary svg{height:20px}
+.bottom{gap:16px;margin-top:4px}.hint{font-size:13px;max-width:185px}.error{color:#8f3418;font-weight:600;font-size:14px}
+.dark{color:white;background:#103b30;border-color:#103b30;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.dark p,.dark .minor{color:#cae2d9}.dark .minor{font-size:14px}.dark .row svg,.dark button{color:var(--mint)}.resultName{gap:15px;color:var(--mint);margin-top:7px}
+.resultName h2{color:#fff;font-size:clamp(31px,3.8vw,45px);letter-spacing:-1.6px}.circle{background:#235342;color:var(--mint);border-radius:16px;width:50px;height:50px}.circle svg{width:28px;height:28px}
+.description{font-size:15px;margin-top:9px}.ratings{display:grid;gap:13px}.score{display:grid;grid-template-columns:98px 1fr 54px;gap:13px;align-items:center;font-size:15px;color:#d4ebe1;font-variant-numeric:tabular-nums}
+.score strong{text-align:right;font-weight:600}.track{overflow:hidden;height:9px;border-radius:8px;background:#ffffff1a}.fill{height:100%;background:#90ab9f;border-radius:7px}.score.best{color:var(--mint);font-weight:600}.score.best .fill{background:var(--mint)}
+.explain{padding-top:16px;border-top:1px solid #ffffff35;font-size:14px}.explain strong{color:#fff}.explain p+p{margin-top:6px}.evidence{color:#c6ebd9}.evidence b{color:var(--mint)}.dark .warn{color:#ffe1ad}.dark .warn strong{color:#ffe1ad}
+.example{display:flex;gap:19px;align-items:center;background:#e6f4ea;border:1px solid #cce5d2;border-radius:17px;margin-top:21px;padding:21px 27px}.example h3{margin-bottom:5px}.example p{font-size:15px;color:#34584a;max-width:680px}.example .tertiary{margin-left:auto;white-space:nowrap;min-height:42px}
+.example .circle{background:#c9ebd3;color:var(--green);border-radius:100%}.example .circle svg{width:23px}.example.amber{background:#fff2dc;border-color:#f0d7b4}.example.amber .circle{background:#ffe5ba;color:#73460d}
+footer{padding:24px 1px 30px;color:var(--muted);font-size:13px;gap:20px}footer button{color:var(--green);font-size:14px}footer button svg{width:16px}
+.statbox{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.statbox .pane{display:grid;gap:9px}.metric{gap:18px;align-items:baseline;color:var(--green)}.metric b{font-size:42px;letter-spacing:-1.9px;line-height:1.25}.metric span{font-size:20px}.statbox p{font-size:15px}
+.list{margin-top:20px}.list .line{flex-wrap:wrap;gap:14px}.list .group{margin:0}.filter{border:1px solid var(--line);border-radius:9px;font-size:14px;padding:8px 11px;background:#fff}.filter[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.listbody{margin-top:17px}.case{display:grid;grid-template-columns:minmax(0,1fr) 117px 129px 85px;align-items:center;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.case p,.record{font-size:15px;color:var(--ink)}.case strong{font-size:14px}.case button{color:var(--green);font-size:14px}.case button svg{width:16px}.case .incorrect{color:#a8441b}.th{font-size:13px;color:var(--muted);border-top:0;padding:4px 0 11px}.tablecaption{font-size:14px;margin-top:13px}
+.steps{display:grid;gap:6px}.step{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:18px 0}.step+.step{border-top:1px solid var(--line)}.step p{margin-top:6px}.step h2{font-size:21px}.badge{width:42px;height:42px;border-radius:50%;background:#ddf6e4;color:var(--green);font-weight:700;font-size:18px}
+details{margin-top:20px}summary{cursor:pointer;font-size:19px;font-weight:600}details select{margin:15px 0;border-radius:10px;border:1px solid var(--line);padding:8px 14px;background:white}.record{padding:12px 0;border-top:1px solid var(--line)}.record b{color:var(--green);display:inline-block;width:125px}
+@media(min-width:950px) and (max-height:820px){.intro{margin:25px 0 21px}.nav{min-height:63px}h1{font-size:42px}.intro p{font-size:17px;margin-top:8px}.pane{padding:24px 27px}.editor{gap:13px}.dark{gap:15px}.example{padding:16px 22px;margin-top:17px}textarea{min-height:100px;font-size:19px}.primary{min-height:46px}.choice{padding:8px 10px}.resultName h2{font-size:39px}footer{padding-top:17px}}
+@media(max-width:1040px){.nav{flex-wrap:wrap}.local{display:none}.pane{padding:23px}.pair{grid-template-columns:1fr 1fr}.choice{padding:8px}.example{padding:19px 22px}.tabs{gap:20px}}
+@media(max-width:840px){.pair,.statbox{grid-template-columns:1fr}.nav{padding-top:15px;gap:10px}.tabs{order:3;width:100%;min-height:48px;justify-content:space-between;gap:10px}.tabs button{height:46px;font-size:14px}.local{display:flex}.intro{margin:28px 0 21px}.intro p{font-size:16px}.example{flex-wrap:wrap;gap:12px}.example .circle{display:none}.example .tertiary{margin-left:0}.case{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:14px;gap:9px}.case p{width:100%}.th{display:none}.case strong:before{content:attr(data-prefix);font-weight:400}.case strong{font-size:13px}.record b{display:block}.list .group{gap:5px}.list .filter{font-size:13px}.brand{font-size:19px}.brand span{font-size:16px}.step{grid-template-columns:35px 1fr;gap:10px}.badge{width:32px;height:32px}.step h2{font-size:19px}}
+@media(max-width:510px){.frame{width:92vw}.brand{gap:7px}.brand span{padding-left:7px}.local{font-size:0}.local svg{width:18px}.tabs{gap:5px}.tabs button{font-size:13px;gap:4px}.tabs svg{display:none}.intro h1{font-size:33px}.pane{padding:20px}.pair{gap:15px}.score{grid-template-columns:90px 1fr 47px;gap:9px;font-size:14px}.example,footer,.bottom{display:grid}.primary{width:100%}.hint{max-width:none}.bottom{gap:8px}.circle{width:41px;height:41px}.circle svg{width:23px}.resultName h2{font-size:31px}.example .tertiary{margin:auto 0}.choice{font-size:13px}textarea{font-size:17px}.line h2{font-size:20px}footer{gap:12px}footer button{justify-self:start}}
+@media print{header,.bottom,.tertiary,footer,.choice,.filter,.case button{display:none}.pane,.example{box-shadow:none;break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<style>{{STIL}}</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%2382f2b1'/%3E%3Cpath d='M24 7v34M10 16l28 16M38 16 10 32' stroke='%230b392f' stroke-width='5.5' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a href="#main" class="skip">Hoppa till innehållet</a>
+<header><div class="frame bar">
+  <button class="wordmark" data-go="hem" aria-label="KAMPUS startsida">kampus{{Asterisk}}</button>
+  <nav class="site-links" aria-label="Huvudmeny">
+    <button data-go="hem" aria-current="page">Hjälpcenter</button>
+    <button data-go="fragor">Vanliga frågor</button>
+    <button class="lab-toggle" data-go="prova">{{FlaskConical}}Supportlabbet</button>
+  </nav>
+</div></header>
+<main id="main" tabindex="-1">
+<section id="hem" aria-labelledby="mainTitle">
+  <div class="hero">
+    <div class="frame hero-wrap">
+      <div class="hero-copy">
+        <h1 id="mainTitle">Hur kan vi hjälpa dig?</h1>
+        <p>Skriv din fråga eller välj ett ämne för att hitta svar.</p>
+        <form id="searchBox" role="search" novalidate>
+          <div class="search-bar">
+            {{Search}}
+            <input id="query" type="text" placeholder="Sök på till exempel rabattkod eller studentpass" aria-label="Sök i hjälpcentret" maxlength="400" autocomplete="off" spellcheck="false" aria-describedby="searchMsg" enterkeyhint="search">
+            <button type="button" class="erase" id="erase" aria-label="Rensa sökningen" hidden>{{X}}</button>
+            <button class="search-btn" type="submit">Sök {{ArrowRight}}</button>
+          </div>
+          <div id="searchMsg" role="alert"></div>
+        </form>
+      </div>
+      <img class="student" alt="" width="1536" height="1024" src="data:image/webp;base64,{{BILD}}">
+    </div>
+  </div>
+  <div class="frame home-body">
+    <section id="hits" hidden aria-labelledby="found">
+      <div class="hits-head"><h2 id="found" tabindex="-1">Sökresultat</h2><button class="link-button" id="allAgain">{{ArrowLeft}} Till startsidan</button></div>
+      <div id="hintline"></div>
+      <div id="searchArticles" class="articles"></div>
+      <button id="why" class="link-button">{{FlaskConical}} Se hur modellen tolkade frågan {{ArrowRight}}</button>
+    </section>
+    <section id="areas" aria-labelledby="areaHead">
+      <h2 id="areaHead">Utforska ämnen</h2>
+      <div class="topics">
+        <button data-topic="Konto" class="topic mint"><span class="topic-icon">{{UserRound}}</span><span class="title">Mitt konto</span><span class="detail">Inloggning och lösenord</span>{{ArrowRight}}</button>
+        <button data-topic="Ansökan" class="topic lilac"><span class="topic-icon">{{FilePenLine}}</span><span class="title">Ansökan</span><span class="detail">Ansök och följ din status</span>{{ArrowRight}}</button>
+        <button data-topic="Studentpass" class="topic gold"><span class="topic-icon">{{IdCard}}</span><span class="title">Studentpass</span><span class="detail">Giltighet, spärr och förnyelse</span>{{ArrowRight}}</button>
+        <button data-topic="Rabatt" class="topic pink"><span class="topic-icon">{{BadgePercent}}</span><span class="title">Rabatter</span><span class="detail">Erbjudanden och koder</span>{{ArrowRight}}</button>
+      </div>
+    </section>
+    <section id="faq" aria-labelledby="faqHead">
+      <div class="faq-top"><h2 id="faqHead" tabindex="-1">Vanliga frågor</h2><button data-go="fragor" class="link-button">Visa alla frågor {{ArrowRight}}</button></div>
+      <div class="articles" id="popular"></div>
+    </section>
+  </div>
+</section>
+<section class="frame catalogue" id="fragor" aria-labelledby="listHead" hidden>
+  <button data-go="hem" class="link-button">{{ArrowLeft}} Hjälpcenter</button>
+  <h1 id="listHead" tabindex="-1">Vanliga frågor</h1>
+  <div class="catalogue-tabs" aria-label="Välj ämne" role="group">
+    <button data-filter="Alla" aria-pressed="true">Alla frågor</button>
+    <button data-filter="Konto">Mitt konto</button><button data-filter="Ansökan">Ansökan</button>
+    <button data-filter="Studentpass">Studentpass</button><button data-filter="Rabatt">Rabatter</button>
+  </div>
+  <div class="articles" id="allArticles"></div>
+  <button data-go="hem" id="returnSearch" class="link-button">{{Search}} Sök i hjälpcentret</button>
+</section>
+<div class="frame lab" hidden id="lab">
+  <div class="lab-head">
+    <span class="lab-name">{{FlaskConical}} Supportlabbet</span>
+    <nav class="tabs" aria-label="Supportlabbets sidor">
+      <button data-go="prova">{{MessageSquareText}}Testa modellen</button>
+      <button data-go="resultat">{{ChartNoAxesColumn}}Testresultat</button>
+      <button data-go="metod">{{BookOpen}}Så fungerar den</button>
+    </nav>
+  </div>
+<section hidden id="prova" aria-labelledby="fragerubrik">
+<div class="intro"><h1 id="fragerubrik">Vart hör frågan hemma?</h1><p>Skriv som en student. Se hur modellen sorterar frågan och vilka ord som påverkar förslaget.</p></div>
+<div class="pair">
+<div class="pane editor">
+<div class="line"><div class="row">{{MessageSquareText}}<h2><label for="entry">Studentens fråga</label></h2></div></div>
+<div><textarea id="entry" rows="3" maxlength="400" placeholder="Skriv ett påhittat supportärende…" aria-describedby="hint"></textarea>
+<div class="line mini"><button id="clear" type="button">Rensa</button><span id="counter"></span></div><div class="error" id="error" role="alert"></div></div>
+<div><div class="minor">Prova ett exempel</div>
+<div class="group" id="choices"><button class="choice" data-example="0">{{Tag}}Rabatt</button><button class="choice" data-example="1">{{UserRound}}Konto</button><button class="choice" data-example="2">{{FileText}}Ansökan</button><button class="choice" data-example="3">{{IdCard}}Studentpass</button></div></div>
+<div class="bottom"><button class="primary" id="classify">Sortera frågan {{ArrowRight}}</button><p class="hint" id="hint">Använd fiktiva uppgifter. Det du skriver sparas inte.</p></div>
+</div>
+<div class="pane dark" id="prediction" role="region" aria-label="Modellens förslag" aria-live="polite" aria-atomic="true">
+<div><p class="minor">Modellens förslag</p><div class="resultName"><div class="circle" id="symbol">{{Inbox}}</div><h2 id="answer"></h2></div><p class="description" id="description"></p></div>
+<div id="ratings" class="ratings"></div>
+<div class="explain"><p id="reasons"></p><p id="extra"></p></div>
+</div></div>
+<div class="example" id="compare"><div class="circle">{{Lightbulb}}</div><div><h3 id="noteTitle">Kan modellen missa en rabattfråga?</h3><p id="noteText">Se vad som händer när studenten nämner ett aktivt kort och frågar om kassan.</p></div><button class="tertiary" id="tryMistake">Prova ett misstag {{ArrowRight}}</button></div>
+</section>
+<section id="resultat" aria-labelledby="resultHeading" hidden>
+<div class="intro"><h1 id="resultHeading">Hur ofta blev det rätt?</h1><p>Modellen fick två test med olika svårighetsgrad. Alla frågor är fiktiva och hölls utanför träningen.</p></div>
+<div id="stats" class="statbox"></div>
+<div class="pane list"><div class="line"><h2>Granska svaren</h2><div class="group" id="sets">
+<button class="filter" data-set="miss" aria-pressed="true">Bara fel</button><button class="filter" data-set="1">Svårare frågor</button><button class="filter" data-set="0">Grundtest</button></div></div>
+<p class="tablecaption" id="caption"></p><div class="listbody" id="cases"></div></div>
+<div class="example"><div class="circle">{{CircleHelp}}</div><div><h3>Vad säger resultatet?</h3><p>Frågorna är få och AI-genererade. Språket kan likna träningsmaterialet. För att veta hur modellen fungerar i praktiken behövs ett nytt test med andra skribenter.</p></div><button class="tertiary" data-go="metod">Se metoden {{ArrowRight}}</button></div>
+</section>
+<section id="metod" aria-labelledby="howHeading" hidden>
+<div class="intro"><h1 id="howHeading">Från text till förslag</h1><p>En enkel textklassificerare i Python och scikit-learn. Här ser du hur ett exempel blir till ett förslag i webbläsaren.</p></div>
+<div class="pane steps">
+<div class="step"><div class="badge">1</div><div><h2>Ge modellen exempel med facit</h2><p id="trainingInfo"></p><p>En fråga om att byta lösenord har etiketten Konto. En fråga om en spärr på ett godkänt kort har etiketten Studentpass.</p></div></div>
+<div class="step"><div class="badge">2</div><div><h2>Gör ord till siffror med TF-IDF</h2><p>Vi delar upp orden i bitar med tre till fem tecken. ”Rabatt” och ”rabatten” delar till exempel ”raba”. Bitar som finns i många olika frågor väger mindre än mer ovanliga bitar.</p></div></div>
+<div class="step"><div class="badge">3</div><div><h2>Lär modellen att sortera</h2><p>Logistisk regression lär sig vilka textbitar som talar för eller emot varje kategori. När en ny fråga kommer in räknar modellen ut ett värde för varje kategori. Högst värde ger förslaget.</p></div></div>
+<div class="step"><div class="badge">4</div><div><h2>Jämför med nya frågor</h2><p>Vi jämför modellens första val med facit. Varje testgrupp har lika många frågor per kategori. Om vi alltid gissar Konto får vi rätt en gång av fyra. Även tveksamma gissningar räknas med.</p></div></div>
+<div class="step"><div class="badge">5</div><div><h2>Låt en människa bedöma svaret</h2><p>Procenttalen visar hur modellen fördelar sitt stöd mellan de fyra alternativen. De är ingen garanti för att svaret är rätt. Ett svagt förslag markeras för granskning. KAMPUS behörighetskontroller ligger helt utanför demon.</p></div></div>
+</div>
+<details class="pane"><summary>Bläddra bland träningsfrågorna</summary><label for="category">Kategori </label><select id="category"></select><div id="examples"></div></details>
+</section>
+<div class="lab-foot"><button id="footNav" data-go="resultat">Se testresultaten {{ArrowRight}}</button></div>
+</div>
+</main>
+<footer><div class="frame bottom-bar">
+  <div><strong>KAMPUS Hjälpcenter</strong><p>Fristående demo med fiktiva uppgifter. Inga ärenden skickas.</p></div>
+  <div class="footer-tools"><button id="privacy">{{ShieldCheck}} Så hanteras din fråga</button><button id="toTop" aria-label="Till sidans början">{{ArrowUp}}</button></div>
+</div></footer>
+<dialog id="privacyInfo" aria-labelledby="privateHead"><div class="line"><h2 id="privateHead">Din fråga stannar här</h2><button aria-label="Stäng" id="closeInfo">{{X}}</button></div>
+<p>Sökningen och klassificeringen körs i webbläsaren. Sidan skickar inget till KAMPUS och sparar inga sökningar i en databas.</p>
+<p>Skriv bara påhittade uppgifter. Klicka på Rensa eller ladda om sidan för att börja om. Inget du skriver tränar om modellen.</p></dialog>
+<template id="symbols"><i data-cat="Rabatt">{{Tag}}</i><i data-cat="Studentpass">{{IdCard}}</i><i data-cat="Ansökan">{{FileText}}</i><i data-cat="Konto">{{UserRound}}</i><i data-cat="none">{{Inbox}}</i><i data-cat="arrow">{{ArrowRight}}</i><i data-cat="plus">{{Plus}}</i><i data-cat="minus">{{Minus}}</i><i data-cat="search">{{Search}}</i></template>
+<!-- {{LICENS}} -->
+<script type="text/plain" id="font-license">{{OFL}}</script>
+<script id="data" type="application/json">{{MODELL}}</script><script>{{KOD}}</script><script>{{HJALP}}</script>
+</body></html>

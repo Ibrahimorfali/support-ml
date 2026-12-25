@@ -1,0 +1,114 @@
+[
+  {
+    "id": "skapa-konto",
+    "cat": "Konto",
+    "q": "Hur skapar jag ett studentkonto?",
+    "answer": "Välj ”Logga in” i KAMPUS och öppna fliken ”Skapa konto”. Ange ett påhittat namn, en e-postadress som slutar på @example.com och ett unikt lösenord på minst 10 tecken. Välj sedan ”Skapa konto”.",
+    "keywords": ["registrera", "registrering", "ny användare", "nytt konto", "bli medlem", "e-postadress", "mejladress", "lösenordskrav", "kom igång"]
+  },
+  {
+    "id": "logga-in",
+    "cat": "Konto",
+    "q": "Hur loggar jag in på KAMPUS?",
+    "answer": "Välj ”Logga in” och fyll i den e-postadress och det lösenord du använde när du skapade kontot. Om inloggningen misslyckas, kontrollera att du skrev rätt adress och lösenord. Konton i den lokala demon och webbversionen är separata.",
+    "keywords": ["logga in", "inloggning", "kommer inte in", "fel lösenord", "mejl", "e-post", "inloggningsproblem", "demokonto"]
+  },
+  {
+    "id": "glomt-losenord",
+    "cat": "Konto",
+    "q": "Jag har glömt mitt lösenord. Vad gör jag?",
+    "answer": "KAMPUS har ingen funktion för att återställa lösenord i demon. Kontrollera om webbläsaren har sparat lösenordet. Om du vill börja om kan du skapa ett nytt testkonto med en annan påhittad e-postadress.",
+    "keywords": ["glömt lösenord", "glömde", "lösenordet", "återställ", "återställning", "byta lösenord", "nytt lösenord", "återställningslänk"]
+  },
+  {
+    "id": "byta-konto",
+    "cat": "Konto",
+    "q": "Hur loggar jag ut och byter konto?",
+    "answer": "Välj ”Logga ut” i KAMPUS. Välj sedan ”Logga in” och ange uppgifterna för det andra kontot.",
+    "keywords": ["logga ut", "utloggning", "byt konto", "annat konto", "profil", "fel konto"]
+  },
+  {
+    "id": "ansok",
+    "cat": "Ansökan",
+    "q": "Hur ansöker jag om ett studentpass?",
+    "answer": "Logga in i KAMPUS och öppna ”Studentpass”. Välj ett lärosäte, fyll i ett påhittat studentnummer och ange utbildningens namn. Välj ”Skicka ansökan” så kan en administratör granska uppgifterna.",
+    "keywords": ["ansök", "söka", "ansöka", "studentkort", "skicka in", "formulär", "utbildning", "universitet", "lärosäte", "studieuppgifter"]
+  },
+  {
+    "id": "folj-ansokan",
+    "cat": "Ansökan",
+    "q": "Hur ser jag om min ansökan är godkänd?",
+    "answer": "Öppna ”Studentpass” och välj ”Uppdatera status”. Om det står ”Väntar på granskning” har du skickat in ansökan och väntar på ett beslut. När en administratör godkänner ansökan visas ditt studentpass på samma sida.",
+    "keywords": ["status", "följa", "granskning", "granskas", "hur lång tid", "väntar", "besked", "inskickad", "handläggningstid", "beslut", "godkännande"]
+  },
+  {
+    "id": "komplettera",
+    "cat": "Ansökan",
+    "q": "Hur kompletterar jag min ansökan?",
+    "answer": "Öppna ”Studentpass” och läs vad administratören ber dig att ändra. Rätta uppgifterna i formuläret och välj ”Skicka in igen”. Administratören kan då granska samma ansökan på nytt.",
+    "keywords": ["komplettering", "kompletteras", "komplettera", "rätta", "ändra", "avslag", "avslagen", "motivering", "fel utbildning", "saknas", "skicka in igen"]
+  },
+  {
+    "id": "studentnummer",
+    "cat": "Ansökan",
+    "q": "Varför står det att studentnumret redan används?",
+    "answer": "Studentnumret finns redan i en ansökan för det valda lärosätet. Kontrollera att du har valt rätt lärosäte och använd ett annat påhittat studentnummer för din testansökan.",
+    "keywords": ["studentnummer", "studentnumret", "upptaget", "dubblett", "redan registrerat", "lärosäte"]
+  },
+  {
+    "id": "visa-pass",
+    "cat": "Studentpass",
+    "q": "Var hittar jag mitt digitala studentpass?",
+    "answer": "Logga in i KAMPUS och välj ”Studentpass”. Där ser du kortet när din ansökan är godkänd och passet är giltigt och aktivt. Testpasset gäller bara i KAMPUS och kan inte användas som studieintyg.",
+    "keywords": ["visa", "hitta", "studentkort", "kortet", "digitalt kort", "syns inte", "testpass", "studieintyg", "godkänt"]
+  },
+  {
+    "id": "sparrat-pass",
+    "cat": "Studentpass",
+    "q": "Vad gör jag om mitt studentpass är spärrat?",
+    "answer": "Kontakta administratören för KAMPUS. En administratör kan häva spärren om passet fortfarande är giltigt. Välj sedan ”Uppdatera status” under ”Studentpass” för att se kortet igen.",
+    "keywords": ["spärrat", "spärrad", "spärra", "spärren", "häva", "aktivera", "inaktivt", "låst", "blockerat", "studentkort", "kortet är spärrat", "kort är spärrat", "spärrat kort"]
+  },
+  {
+    "id": "giltighet",
+    "cat": "Studentpass",
+    "q": "Hur länge gäller mitt studentpass?",
+    "answer": "Studentpasset gäller i ett år från godkännandet. Öppna ”Studentpass” och läs datumet under ”Giltigt till” på kortet för att se sista giltighetsdagen.",
+    "keywords": ["giltighetstid", "giltigt", "giltighet", "utgångsdatum", "datum", "går ut", "hur länge", "studentkort"]
+  },
+  {
+    "id": "fornya-pass",
+    "cat": "Studentpass",
+    "q": "Hur förnyar jag ett studentpass som gått ut?",
+    "answer": "När passet har gått ut visas ett formulär under ”Studentpass”. Kontrollera dina fiktiva studieuppgifter och välj ”Ansök om förnyelse”. En administratör granskar ansökan innan du får ett nytt pass.",
+    "keywords": ["förnya", "förnyelse", "förlänga", "utgånget", "löpt ut", "gått ut", "ny termin", "nytt kort"]
+  },
+  {
+    "id": "saknad-kod",
+    "cat": "Rabatt",
+    "q": "Varför ser jag rabatten men inte rabattkoden?",
+    "answer": "Alla kan se erbjudandena, men du behöver vara inloggad med ett giltigt studentpass utan spärr för att se koderna. Kontrollera passets status under ”Studentpass” och öppna sedan ”Erbjudanden” igen.",
+    "keywords": ["saknad rabattkod", "rabattkod", "rabattkoden", "rabattkoder", "koden", "saknas", "låst", "kräver giltigt studentpass", "aktivt kort", "visas inte", "kassan", "ingen rabattkod", "hittar inte koden", "ser ingen kod", "rabattkoden saknas", "saknar kod", "saknar rabattkod", "saknar rabattkoden"]
+  },
+  {
+    "id": "kopiera-kod",
+    "cat": "Rabatt",
+    "q": "Hur kopierar jag en rabattkod?",
+    "answer": "Öppna ”Erbjudanden” och välj ”Kopiera kod” under det erbjudande du vill prova. Om webbläsaren inte kan kopiera koden kan du markera texten och kopiera den själv.",
+    "keywords": ["kopiera", "kopierad", "kopiering", "kod", "knappen", "urklipp", "markera", "ingenting händer"]
+  },
+  {
+    "id": "anvanda-kod",
+    "cat": "Rabatt",
+    "q": "Kan jag använda rabattkoden i en butik?",
+    "answer": "Alla rabattkoder och erbjudanden i KAMPUS är fiktiva. Du kan prova att kopiera en kod i demon, men den ger ingen rabatt vid ett köp i butik eller på nätet.",
+    "keywords": ["kassa", "kassan", "använda", "butik", "online", "nätbutik", "ogiltig kod", "fungerar inte", "studentrabatt", "köp", "demokod", "kampanjkod"]
+  },
+  {
+    "id": "intressen",
+    "cat": "Rabatt",
+    "q": "Hur väljer jag vilka erbjudanden jag ser först?",
+    "answer": "Logga in och öppna ”Erbjudanden”. Under ”Mina intressen” väljer du de kategorier du vill se först. Valen sparas på ditt konto och du kan återgå till den vanliga ordningen med ”Rensa val”.",
+    "keywords": ["mina intressen", "rekommendationer", "för dig", "ordning", "sortera", "träning", "förmåner", "rensa val", "kategorier", "personliga erbjudanden"]
+  }
+]
